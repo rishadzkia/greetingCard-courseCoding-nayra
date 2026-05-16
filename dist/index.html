@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <title>Greeting Card Perkenalan</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Pacifico&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background -->
+  <ul class="circles" id="bg-circles"></ul>
+
+  <!-- Card -->
+  <div class="card-container" id="mainCard">
+
+    <div class="card-inner">
+
+      <!-- FRONT -->
+      <div class="card-front">
+
+        <div class="floating text-6xl mb-4">
+          👋
+        </div>
+
+        <h1 class="title mb-4">
+          Halo Semua !
+        </h1>
+
+        <p class="text-xl font-semibold">
+          Ada pesan spesial untukmu...
+        </p>
+
+        <div class="mt-10 animate-bounce">
+          <p class="text-sm">Klik untuk membuka</p>
+          <span>👇</span>
+        </div>
+
+      </div>
+
+      <!-- BACK -->
+      <div class="card-back">
+
+        <img
+          src="https://i.pinimg.com/736x/77/6d/0d/776d0dc5f16ea05d4a06762d68c232af.jpg"
+          alt="Foto Profil"
+          class="profile-img"
+        >
+
+        <h2 class="text-2xl font-bold text-gray-800">
+          Halo, Aku Nayra !
+        </h2>
+
+        <p class="text-blue-500 font-medium mb-4">
+         Pretty and Smart Girl
+        </p>
+
+        <div class="bg-gray-50 p-4 rounded-xl text-left text-sm leading-relaxed text-gray-600">
+          "Ini hari pertamaku belajar coding!!"
+        </div>
+
+        <div class="flex gap-3 mt-6">
+
+          <button
+            onclick="showMessage('Senang berkenalan denganmu! 😊')"
+            class="bg-red-400 p-2 rounded-full text-white hover:bg-red-500 transition-colors"
+          >
+            ❤
+          </button>
+
+          <button
+            onclick="showMessage('Mari kita mulai coding! 🚀')"
+            class="bg-blue-400 p-2 rounded-full text-white hover:bg-blue-500 transition-colors"
+          >
+            💬
+          </button>
+
+          <button
+            onclick="copyLink()"
+            class="bg-green-400 p-2 rounded-full text-white hover:bg-green-500 transition-colors"
+          >
+            🔗
+          </button>
+
+        </div>
+
+        <button
+          class="btn-interact"
+          onclick="event.stopPropagation(); flipBack()"
+        >
+          Tutup Kartu
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Alert -->
+  <div id="custom-alert">
+    Pesan terkirim!
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
